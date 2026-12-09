@@ -3,29 +3,26 @@
     "name": "comps-react-fin",
     "app_group_name": "comps-react-fin",
     "git_repo_url": "",
-    "online_version": "2026.11.22",
-    "build_version": "2026.11.22"
+    "online_version": "2026.12.9-1",
+    "build_version": "2026.12.9-1"
   },
   "version": {
     "plugin_ver": "4.3.20",
     "extract_mode": "build",
     "sub_app_name": "comps-react-fin",
-    "sub_app_version": "2026.11.22",
+    "sub_app_version": "2026.12.9-1",
     "src_map": {
-      "webDirPath": "/comps-react-fin/hel_dist",
-      "htmlIndexSrc": "/comps-react-fin/hel_dist/index.html",
+      "webDirPath": "https://melt-js.github.io/comps-react-fin/hel_dist",
+      "htmlIndexSrc": "https://melt-js.github.io/comps-react-fin/hel_dist/index.html",
       "extractMode": "all",
       "iframeSrc": "",
-      "chunkCssSrcList": [
-        "/comps-react-fin/hel_dist/static/css/769.1a0dfc92.chunk.css",
-        "/comps-react-fin/hel_dist/static/css/85.1a0dfc92.chunk.css"
-      ],
+      "chunkCssSrcList": [],
       "chunkJsSrcList": [
-        "/comps-react-fin/hel_dist/static/js/runtime.bb6a65c5.js",
-        "/comps-react-fin/hel_dist/static/js/vendor.8dbd1156.js",
-        "/comps-react-fin/hel_dist/static/js/main.ad1dc779.js",
-        "/comps-react-fin/hel_dist/static/js/769.c4477226.chunk.js",
-        "/comps-react-fin/hel_dist/static/js/85.074661b5.chunk.js"
+        "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/runtime.acd90871.js",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/vendor.83692821.js",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/main.2da4e1ba.js",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/458.c814fe84.chunk.js",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/830.222499cb.chunk.js"
       ],
       "staticCssSrcList": [],
       "staticJsSrcList": [
@@ -39,7 +36,7 @@
           "tag": "link",
           "append": false,
           "attrs": {
-            "href": "/comps-react-fin/hel_dist/favicon.ico",
+            "href": "https://melt-js.github.io/comps-react-fin/hel_dist/favicon.ico",
             "rel": "icon"
           }
         },
@@ -61,7 +58,7 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "/comps-react-fin/hel_dist/static/js/runtime.bb6a65c5.js",
+            "src": "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/runtime.acd90871.js",
             "defer": "defer"
           }
         },
@@ -69,7 +66,7 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "/comps-react-fin/hel_dist/static/js/vendor.8dbd1156.js",
+            "src": "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/vendor.83692821.js",
             "defer": "defer"
           }
         },
@@ -77,21 +74,21 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "/comps-react-fin/hel_dist/static/js/main.ad1dc779.js",
+            "src": "https://melt-js.github.io/comps-react-fin/hel_dist/static/js/main.2da4e1ba.js",
             "defer": "defer"
           }
         }
       ],
       "bodyAssetList": [],
       "otherSrcList": [
-        "/comps-react-fin/hel_dist/asset-manifest.json",
-        "/comps-react-fin/hel_dist/favicon.ico",
-        "/comps-react-fin/hel_dist/index.html",
-        "/comps-react-fin/hel_dist/manifest.json",
-        "/comps-react-fin/hel_dist/robots.txt",
-        "/comps-react-fin/hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg"
+        "https://melt-js.github.io/comps-react-fin/hel_dist/asset-manifest.json",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/favicon.ico",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/index.html",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/manifest.json",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/robots.txt",
+        "https://melt-js.github.io/comps-react-fin/hel_dist/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg"
       ]
     },
-    "html_content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"/comps-react-fin/hel_dist/favicon.ico\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"description\" content=\"Create Remote React Comp With hel-micro\"/><title>Remote React Comp</title><script src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"></script><script src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"></script><script defer=\"defer\" src=\"/comps-react-fin/hel_dist/static/js/runtime.bb6a65c5.js\"></script><script defer=\"defer\" src=\"/comps-react-fin/hel_dist/static/js/vendor.8dbd1156.js\"></script><script defer=\"defer\" src=\"/comps-react-fin/hel_dist/static/js/main.ad1dc779.js\"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+    "html_content": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"icon\" href=\"https://melt-js.github.io/comps-react-fin/hel_dist/favicon.ico\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><meta name=\"description\" content=\"Create Remote React Comp With hel-micro\"/><title>Remote React Comp</title><script src=\"https://unpkg.com/react@18.3.1/umd/react.production.min.js\"></script><script src=\"https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-react-fin/hel_dist/static/js/runtime.acd90871.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-react-fin/hel_dist/static/js/vendor.83692821.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-react-fin/hel_dist/static/js/main.2da4e1ba.js\"></script></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
   }
 }
